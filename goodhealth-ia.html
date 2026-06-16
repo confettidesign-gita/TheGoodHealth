@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TGH Full Information Architecture</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{background:#f8f2e7;color:#183528}
+section{padding:80px 8%}
+.hero{min-height:100vh;display:flex;justify-content:center;flex-direction:column;background:radial-gradient(circle at top left,#d9e9bc,transparent 35%),radial-gradient(circle at bottom right,#b5d7c4,transparent 35%)}
+.tag{background:white;padding:12px 22px;border-radius:40px;width:max-content;font-weight:800;margin-bottom:30px}
+h1{font-size:76px;line-height:.9;letter-spacing:-5px;max-width:1000px}
+h2{font-size:44px;margin-bottom:30px;letter-spacing:-2px}
+h3{font-size:24px;margin-bottom:15px}
+p{line-height:1.6;color:#526253}
+.hero p{font-size:24px;max-width:850px;margin-top:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:25px}
+.card{background:white;padding:32px;border-radius:30px;box-shadow:0 20px 60px #0001}
+.dark{background:#173b2f;color:white}.dark p{color:#e7eee5}.dark .card{background:#ffffff15;color:white}
+details{background:#f1eadc;border-radius:18px;padding:20px;margin:14px 0}
+details[open]{background:#e5efd8}
+summary{font-weight:900;cursor:pointer}
+ul{padding-left:22px;margin-top:15px;line-height:1.8}
+.label{display:inline-block;background:#dcecc8;padding:8px 16px;border-radius:40px;margin-bottom:20px;font-weight:800}
+.quote{font-size:38px;line-height:1.2;font-weight:900}
+footer{text-align:center;padding:50px;font-weight:800}
+</style>
+</head>
+<body>
+
+<div style="position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(248,242,231,.92);backdrop-filter:blur(12px);padding:14px 32px;display:flex;align-items:center;border-bottom:1px solid #e2dac8;">
+  <a href="index.html" style="text-decoration:none;font-size:14px;font-weight:700;color:#7aa95c;display:flex;align-items:center;gap:8px;">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 8H3M3 8L7 4M3 8L7 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Back to Overview
+  </a>
+</div>
+<div style="height:52px;"></div>
+
+<section class="hero">
+<div class="tag">The Good Health · Full IA Strategy</div>
+<h1>From natural food commerce to a complete health ecosystem</h1>
+<p>A scalable architecture designed so an ecommerce website can grow into clinics, community, care platform and global expansion without rebuilding the website.</p>
+</section>
+
+
+<section>
+<h2>Final Navigation</h2>
+<div class="grid">
+<div class="card"><h3>Primary</h3><p>Home<br>Shop by Goal<br>Shop by Concern<br>Shop by Category<br>All Products<br>Learn<br>Our Story</p></div>
+<div class="card"><h3>Future Additions</h3><p>Clinics<br>Your Health Journey<br>Community Network<br>International Store</p></div>
+<div class="card"><h3>Utility</h3><p>Search<br>Account<br>Cart<br>Checkout</p></div>
+</div>
+</section>
+
+
+<section class="dark">
+<h2>Goal vs Concern vs Care</h2>
+<div class="grid">
+<div class="card"><h3>Shop by Goal</h3><p>User asks: What do I want to achieve?<br><br>Weight, Energy, Immunity, Sleep, Ageing.<br><br>Outcome-driven.</p></div>
+<div class="card"><h3>Shop by Concern</h3><p>User asks: What problem do I need help with?<br><br>Diabetes, BP, Acidity, Cholesterol.<br><br>Solution-driven.</p></div>
+<div class="card"><h3>Shop by Care</h3><p>User asks: What health area should I maintain?<br><br>Heart Care, Gut Care, Joint Care.<br><br>Used as grouping layer.</p></div>
+</div>
+</section>
+
+
+<section>
+<h2>Sitemap 01 — Current Ecommerce IA</h2>
+<span class="label">Phase 1 Launch Architecture</span>
+
+
+<div class="grid">
+
+
+<div class="card"><h3>Home</h3>
+<details open><summary>Sections</summary><ul>
+<li>Hero + Nothing Unnecessary Promise</li><li>Trust Signals</li><li>Shop by Goal</li><li>Shop by Concern</li><li>Shop by Category</li><li>Featured Products</li><li>Popular Products</li><li>New Launches</li><li>Health Bundles</li><li>Dr. Raju's Guidance</li><li>Reviews</li></ul></details></div>
+
+
+<div class="card"><h3>Shop by Goal</h3>
+<details open><summary>Goal Journey</summary><ul>
+<li>Choose Goal</li><li>Goal Education</li><li>Recommended Products</li><li>Recipes</li><li>Videos</li><li>Stories</li><li>FAQs</li></ul></details></div>
+
+
+<div class="card"><h3>Shop by Concern</h3>
+<details open><summary>Concern Journey</summary><ul>
+<li>Understand Concern</li><li>Dr. Raju Explains</li><li>Starter Packs</li><li>Products</li><li>Lifestyle Tips</li><li>Customer Experiences</li></ul></details></div>
+
+
+<div class="card"><h3>Shop by Category</h3>
+<details open><summary>Categories</summary><ul>
+<li>Millets & Grains</li><li>Oils</li><li>Sweeteners</li><li>Superfoods</li><li>Snacks</li><li>Drinks</li><li>Daily Essentials</li></ul></details></div>
+
+
+<div class="card"><h3>Products + PDP</h3>
+<details open><summary>Structure</summary><ul>
+<li>Advanced Filters</li><li>Product Hero</li><li>Ingredients</li><li>What We Left Out</li><li>Benefits</li><li>Usage</li><li>Reviews</li><li>Related Products</li></ul></details></div>
+
+
+<div class="card"><h3>Learn + Story</h3>
+<details open><summary>Trust Ecosystem</summary><ul>
+<li>Guides</li><li>Recipes</li><li>Videos</li><li>Articles</li><li>Origin Story</li><li>About Dr. Raju</li><li>Arogyalayam</li><li>Certifications</li></ul></details></div>
+
+
+</div>
+</section>
+
+
+
+<section>
+<h2>Sitemap 02 — Future Expansion IA</h2>
+<span class="label">Built as add-on layers. No restructuring required.</span>
+
+
+<div class="grid">
+
+
+<div class="card"><h3>Clinics</h3>
+<details open><summary>Layer 2</summary><ul>
+<li>Clinic Landing</li><li>Book Visit</li><li>Patient Journey</li></ul></details></div>
+
+
+<div class="card"><h3>Your Health Journey</h3>
+<details open><summary>Care Platform</summary><ul>
+<li>Health Profile</li><li>Vitals Log</li><li>Diet Tracker</li><li>Treatment Records</li><li>Doctor Follow-up</li><li>Reminders</li></ul></details></div>
+
+
+<div class="card"><h3>Community Network</h3>
+<details open><summary>Members</summary><ul>
+<li>Join Network</li><li>Validator Program</li><li>Micro Distributor Program</li><li>Member Portal</li></ul></details></div>
+
+
+<div class="card"><h3>International Expansion</h3>
+<details open><summary>Global Commerce</summary><ul>
+<li>Country Selector</li><li>Local Product Range</li></ul></details></div>
+
+
+<div class="card"><h3>Unified Account</h3>
+<details open><summary>Future Hub</summary><ul>
+<li>Orders</li><li>Subscriptions</li><li>Clinic History</li><li>Health Records</li><li>Community Status</li><li>Loyalty</li></ul></details></div>
+
+
+</div>
+</section>
+
+
+<section class="dark"><div class="quote">Launch commerce first.<br><br>Add care, clinics and community later through connected modules.</div></section>
+
+
+<footer>Information Architecture Strategy Presentation</footer>
+
+
+</body>
+</html>

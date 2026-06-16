@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA Strategy — Dr. Manthena Ecosystem</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    background: #faf7ef;
+    color: #18251d;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 24px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: #7aa95c;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1;
+    text-align: center;
+    max-width: 700px;
+    margin-bottom: 16px;
+  }
+
+  .sub {
+    font-size: 17px;
+    color: #506050;
+    text-align: center;
+    max-width: 480px;
+    line-height: 1.6;
+    margin-bottom: 64px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+    width: 100%;
+    max-width: 760px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 32px;
+    padding: 44px 36px;
+    box-shadow: 0 24px 64px rgba(0,0,0,.07);
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: transform .2s ease, box-shadow .2s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 32px;
+    border: 2px solid transparent;
+    transition: border-color .2s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 36px 80px rgba(0,0,0,.11);
+  }
+
+  .card:hover::before {
+    border-color: #7aa95c44;
+  }
+
+  .card-icon {
+    font-size: 36px;
+    line-height: 1;
+  }
+
+  .card-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #7aa95c;
+  }
+
+  .card h2 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -.5px;
+    line-height: 1.2;
+  }
+
+  .card p {
+    font-size: 15px;
+    color: #506050;
+    line-height: 1.55;
+  }
+
+  .card-cta {
+    margin-top: auto;
+    padding-top: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #7aa95c;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .card-cta svg {
+    transition: transform .2s ease;
+  }
+
+  .card:hover .card-cta svg {
+    transform: translateX(4px);
+  }
+
+  .card.green {
+    background: linear-gradient(145deg, #f0f9e4, #e8f5d6);
+  }
+
+  .card.dark {
+    background: #173b2f;
+    color: white;
+  }
+
+  .card.dark p { color: #a8c9a0; }
+  .card.dark .card-label { color: #7ecb7e; }
+  .card.dark .card-cta { color: #7ecb7e; }
+
+  footer {
+    margin-top: 80px;
+    font-size: 13px;
+    color: #9aaa9a;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+  <p class="eyebrow">Information Architecture Strategy</p>
+  <h1>Dr. Manthena Ecosystem</h1>
+  <p class="sub">Two interconnected platforms, one philosophy. Explore the IA strategy for each.</p>
+
+  <div class="cards">
+
+    <a href="goodhealth-ia.html" class="card green">
+      <div class="card-icon">🌾</div>
+      <span class="card-label">Ecommerce Platform</span>
+      <h2>The Good Health</h2>
+      <p>Website Information Architecture — from natural food commerce to a complete health ecosystem.</p>
+      <span class="card-cta">
+        View Strategy
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </a>
+
+    <a href="drmanthena-ia.html" class="card dark">
+      <div class="card-icon">🌿</div>
+      <span class="card-label">Movement Platform</span>
+      <h2>Dr. Raju Manthena</h2>
+      <p>Website Information Architecture — building India's nature health movement platform.</p>
+      <span class="card-cta">
+        View Strategy
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </a>
+
+  </div>
+
+  <footer>Information Architecture Strategy Presentation</footer>
+
+</body>
+</html>
